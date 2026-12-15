@@ -1212,5 +1212,67 @@
         ],
         "promos": [],
         "timestamp": "2026-12-15T14:45:45.372462"
+    },
+    {
+        "member_name": "Ben Johnson",
+        "manager": "Dillon",
+        "membership": [
+            "Men\u2019s Testosterone 1 Membership"
+        ],
+        "tests": [],
+        "medications": [
+            {
+                "name": "DHEA/Pregnenolone Capsule SR",
+                "dosing": "25/25 mg",
+                "description": "A hormone-precursor combination used to support adrenal-androgen pathways, neurosteroid balance, stress resilience, and downstream hormone production when levels are low or suboptimal.",
+                "indication": "May fit clients with fatigue, low resilience, mood changes, stress sensitivity, low libido, or lab patterns suggesting low DHEA or pregnenolone, with hormone response monitored over time.",
+                "sku": "EMP-251",
+                "non_ship_states": "CA, MN, WI",
+                "type": "Medication"
+            },
+            {
+                "name": "Testosterone Cypionate in GSO",
+                "dosing": "EMP-321: 20 mg/ml; 5 ml; EMP-375: 50 mg/ml; 5 ml",
+                "description": "An injectable testosterone option used in clinician-guided hormone care to support testosterone levels when symptoms and lab results indicate a need for treatment.",
+                "indication": "May fit clients with low-testosterone patterns such as low libido, low motivation, fatigue, mood changes, reduced training response, or poor recovery, with individualized dosing and ongoing lab monitoring.",
+                "sku": "EMP-321; EMP-375",
+                "non_ship_states": "CA, IA, MA, WI",
+                "type": "Medication"
+            }
+        ],
+        "peptides": [
+            {
+                "name": "Semax [N-Acetyl] Nasal Spray",
+                "dosing": "VPI-95: (T1); 7500 mcg/mL; 7.5 ml; VPI-97: (T1); 7500 mcg/mL; 15 ml",
+                "description": "A nootropic-focused therapy used in research-informed cognitive-support protocols targeting focus, learning, memory, or neuro-resilience pathways.",
+                "indication": "May fit carefully screened clients with brain fog, cognitive-performance goals, or focus concerns after review of mood history, sleep, stimulants, medications, and regulatory status.",
+                "sku": "VPI-95; VPI-97",
+                "non_ship_states": "",
+                "type": "Peptide"
+            },
+            {
+                "name": "Glutathione [L] Injection",
+                "dosing": "(T1); 200 mg/mL; 20 %; 30 ml",
+                "description": "A glutathione support therapy used to reinforce antioxidant capacity, oxidative-stress resilience, and detoxification-related pathways.",
+                "indication": "May fit clients with recovery demands, oxidative-stress concerns, detoxification-support goals, or high training load when route, sensitivity, and overall care context are reviewed.",
+                "sku": "VPI-145",
+                "non_ship_states": "",
+                "type": "Peptide"
+            }
+        ],
+        "supplements": [
+            {
+                "name": "Thyroid Support Bundle",
+                "description": "A comprehensive supplement package designed to support thyroid function.",
+                "indication": "Optimize your thyroid function with our Thyroid Support Bundle, featuring Selenium, D3 Liquid, and more."
+            },
+            {
+                "name": "Tudca",
+                "description": "A bile acid supplement that supports liver health and detoxification processes.",
+                "indication": "A breakthrough bile acid supplement. TUDCA supports optimal liver function by promoting bile flow, reducing liver inflammation, and protecting against oxidative stress."
+            }
+        ],
+        "promos": [],
+        "timestamp": "2026-12-15T20:30:33.933534"
     }
 ]
